@@ -43,7 +43,7 @@ def opcion5(opcion):
         return True
 
 
-historial=0
+historial=5
 asientos_totales=100
 while True:
     menu()
